@@ -1,4 +1,4 @@
-# Online-Teaching-Site
+ # Online-Teaching-Site
 **EduVibe** is a modern, immersive online learning platform designed to connect eager learners with expert mentors through cutting-edge courses and live interactive sessions.
 
 The platform features a sleek dark-themed interface with vibrant gradient accents, creating a premium, tech-forward atmosphere that appeals to serious learners. At its core, EduVibe offers three distinct learning paths—Beginner, Professional, and Expert—each tailored to different skill levels with personalized progress tracking and AI-powered recommendations.
