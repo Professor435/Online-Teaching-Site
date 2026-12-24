@@ -7,4 +7,4 @@ Key highlights include **live streaming classes** with real-time viewer interact
 
 With functional features like global search, shopping cart integration, wishlists, and personalized dashboards tracking learning streaks and course completion, EduVibe delivers a complete educational ecosystem that goes beyond passive video content to foster genuine skill development and professional growth.
 
-for Full version Contact us (professorshami435@gmail.coms)
+for Full version Contact us (professorshami435@gmail.coms) 
